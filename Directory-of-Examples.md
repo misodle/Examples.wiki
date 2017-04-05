@@ -11,5 +11,5 @@ UI Blocking - spinning GIF
 * FAQ003 - VL Web Page
 * FAQ003s - Server Module
 * FAQ003er - External Resource - spinning GIF
-* Explain the issues related to UI blocking
+* Explain the issues related to UI blocking / ways that work and do not work
 
