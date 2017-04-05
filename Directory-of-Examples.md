@@ -13,3 +13,6 @@ UI Blocking - spinning GIF
 * FAQ003er - External Resource - spinning GIF
 * Explain the issues related to UI blocking / ways that work and do not work
 
+Menu Bars - center menu items
+* FAQ004 - VL Web Page
+* pro-grammatically collect menu items and center them by iterating controls (FOR EACH)
