@@ -28,9 +28,9 @@ Google Charts Example
 * FAQ006 - VL Web Page
 * FAQ006w - Widget
 * Add ability to change chart column colors
-* (this example was copied from the shipped demo chart sample)
+* (this example was copied from the shipped demo chart sample - this has a few parts so you need to load the demo examples in any partition you try to use this)
 * xDemoWebGoogleCharts -> FAQ006   Web Page
-*  xGoogleColumnChart  -> FAQ006w  Widget
+* xGoogleColumnChart  -> FAQ006w  Widget
 
 
 
