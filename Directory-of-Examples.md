@@ -24,4 +24,13 @@ Prompts in List
 * update row on prompt close
 * all in 1 example (no RP for prompt)
 
+Google Charts Example
+* FAQ006 - VL Web Page
+* FAQ006w - Widget
+* Add ability to change chart column colors
+* (this example was copied from the shipped demo chart sample)
+* xDemoWebGoogleCharts -> FAQ006   Web Page
+*  xGoogleColumnChart  -> FAQ006w  Widget
+
+
 
