@@ -16,3 +16,12 @@ UI Blocking - spinning GIF
 Menu Bars - center menu items
 * FAQ004 - VL Web Page
 * pro-grammatically collect menu items and center them by iterating controls (FOR EACH)
+
+Prompts in List
+* FAQ005 - VL Web Page
+* 3 dots prompt in list
+* click on cell prompt in list
+* update row on prompt close
+* all in 1 example (no RP for prompt)
+
+
