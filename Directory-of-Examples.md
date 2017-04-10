@@ -32,5 +32,17 @@ Google Charts Example
 * xDemoWebGoogleCharts -> FAQ006   Web Page
 * xGoogleColumnChart  -> FAQ006w  Widget
 
+Dynamic Menu Example (using List)
+* FAQ007 - VL Web Page
+* FAQ007Theme  - Custom Theme (to control Custom List appearance)
+* FAQ007M1 - RP - Menu Item 1
+* FAQ007M2 - RP - Menu Item 2
+* FAQ007M3 - RP - Menu Item 3-10
+* This example uses a List to build a "dynamic" list of menu options (this would involve user written code to control menu options based upon some security file.
+* Each menu option loads a reusable part which is a panel. The RP is loaded dynamically as needed.
+* Uses a collection to hold references to each RP.
+
+
+
 
 
